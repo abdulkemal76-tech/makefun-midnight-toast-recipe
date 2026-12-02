@@ -8,7 +8,7 @@ Entry for the make.fun bounty [The Midnight Toast Recipe Contest](https://make.f
 
 ## The recipe
 
-**The 12:04 Soy-Honey Toast** — one thick slice of white bread; butter, soy sauce, honey, sesame seeds. Melt a knob of butter in a pan over medium heat until it foams, stir in a teaspoon of soy sauce and a teaspoon of honey — it hisses and turns amber — then fry each side for about a minute, until the edges go dark gold and sticky. Shower it with sesame seeds and eat it standing at the counter in the dark kitchen, the glaze still crackling, salt and sweet fighting on your tongue.
+**The 12:04 Soy-Honey Toast** — one thick slice of white bread, and just four pantry staples: butter, soy sauce, honey, sesame seeds. The twist is the soy sauce used the wrong way round, as a dessert glaze: butter foams in the pan, soy sauce and honey hiss in and turn amber, and the bread fries in it until the edges go dark gold and sticky. Four minutes, one pan, eaten standing at the counter in the dark kitchen, salt and sweet fighting on your tongue.
 
 ## Run it
 
@@ -16,4 +16,4 @@ Entry for the make.fun bounty [The Midnight Toast Recipe Contest](https://make.f
 python3 main.py   # writes the recipe to /output/entry.txt
 ```
 
-`main.py` uses only the Python standard library.
+`main.py` is Python 3.13 and uses only the standard library. The written recipe is 550 characters, inside the contest's 1–600 character gate.
